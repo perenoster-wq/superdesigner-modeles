@@ -1,0 +1,902 @@
+[
+{
+"id": 1,
+"titre": "Pas une page qu'on arrache",
+"texte": "Le pardon n'est pas aussi facile qu'une page de magazine que l'on arrache.",
+"auteur": "Sandrine Fillassier",
+"source": "",
+"couleur": "#33415f",
+"fond": "bg/01.jpg"
+},
+{
+"id": 2,
+"titre": "Quand on aime beaucoup…",
+"texte": "Celui qui aime beaucoup ne pardonne pas facilement.",
+"auteur": "Paul Claudel",
+"source": "",
+"couleur": "#363d72",
+"fond": "bg/02.jpg"
+},
+{
+"id": 3,
+"titre": "La mémoire résiste",
+"texte": "Pardonner demande du temps ; le plus difficile reste le pardon de la mémoire.",
+"auteur": "D'après Tim Guénard",
+"source": "Plus fort que la haine, 1999",
+"couleur": "#4f5b74",
+"fond": "bg/03.jpg"
+},
+{
+"id": 4,
+"titre": "La haine épuise",
+"texte": "Le pardon n'est pas toujours facile, mais la haine est si épuisante.",
+"auteur": "Anonyme",
+"source": "",
+"couleur": "#50545f",
+"fond": "bg/04.jpg"
+},
+{
+"id": 5,
+"titre": "Ouvrir la prison",
+"texte": "Pardonner, c'est libérer un prisonnier… et découvrir que ce prisonnier, c'était vous.",
+"auteur": "Lewis B. Smedes",
+"source": "",
+"couleur": "#7a5264",
+"fond": "bg/05.jpg"
+},
+{
+"id": 6,
+"titre": "Pas de paix sans pardon",
+"texte": "Il n'y a pas de paix sans justice, il n'y a pas de justice sans pardon.",
+"auteur": "Saint Jean-Paul II",
+"source": "Message pour la Journée mondiale de la paix, 2002",
+"couleur": "#7c5c83",
+"fond": "bg/06.jpg"
+},
+{
+"id": 7,
+"titre": "Faites de même",
+"texte": "Supportez-vous les uns les autres, et pardonnez si vous avez des reproches à vous faire. Le Seigneur vous a pardonné : faites de même.",
+"auteur": "Saint Paul",
+"source": "Lettre aux Colossiens 3, 13",
+"couleur": "#a2603f",
+"fond": "bg/07.jpg"
+},
+{
+"id": 8,
+"titre": "Un jour…",
+"texte": "Le pardon n'est pas facile, mais si cette personne tient à vous, elle vous pardonnera un jour…",
+"auteur": "Scaudron",
+"source": "",
+"couleur": "#5d7a49",
+"fond": "bg/08.jpg"
+},
+{
+"id": 9,
+"titre": "Du mal, jamais",
+"texte": "Faire toujours le bien, du bien à tous, du mal jamais à personne.",
+"auteur": "Saint Luigi Orione",
+"source": "",
+"couleur": "#4b7f36",
+"fond": "bg/09.jpg"
+},
+{
+"id": 10,
+"titre": "Malgré un cœur froid",
+"texte": "Le pardon n'est pas une émotion. C'est un acte de la volonté, et la volonté peut agir quelle que soit la température du cœur.",
+"auteur": "Corrie ten Boom",
+"source": "Rescapée de Ravensbrück",
+"couleur": "#3d5578",
+"fond": "bg/10.jpg"
+},
+{
+"id": 11,
+"titre": "Élargir l'avenir",
+"texte": "Le pardon ne change pas le passé, mais il élargit l'avenir.",
+"auteur": "Paul Boese",
+"source": "",
+"couleur": "#9a6440",
+"fond": "bg/11.jpg"
+},
+{
+"id": 12,
+"titre": "Le pardon des forts",
+"texte": "Le faible ne peut jamais pardonner. Le pardon est l'attribut des forts.",
+"auteur": "Mahatma Gandhi",
+"source": "",
+"couleur": "#7a3858",
+"fond": "bg/12.jpg"
+},
+{
+"id": 13,
+"titre": "Chaque jour",
+"texte": "Le pardon n'est pas un acte occasionnel, c'est une attitude permanente.",
+"auteur": "Martin Luther King",
+"source": "",
+"couleur": "#7a4e44",
+"fond": "bg/13.jpg"
+},
+{
+"id": 14,
+"titre": "Pas d'avenir sans pardon",
+"texte": "Il n'y a pas d'avenir sans pardon.",
+"auteur": "Desmond Tutu",
+"source": "Prix Nobel de la paix",
+"couleur": "#4e5a88",
+"fond": "bg/14.jpg"
+},
+{
+"id": 15,
+"titre": "Le parfum de la violette",
+"texte": "Le pardon est le parfum que la violette répand sur le talon qui l'a écrasée.",
+"auteur": "Attribué à Mark Twain",
+"source": "",
+"couleur": "#5c3f8a",
+"fond": "bg/15.jpg"
+},
+{
+"id": 16,
+"titre": "Sans compter",
+"texte": "Je ne te dis pas jusqu'à sept fois, mais jusqu'à soixante-dix fois sept fois.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Matthieu 18, 22",
+"couleur": "#28345e",
+"fond": "bg/16.jpg"
+},
+{
+"id": 17,
+"titre": "Pardonne-leur",
+"texte": "Père, pardonne-leur : ils ne savent pas ce qu'ils font.",
+"auteur": "Jésus en croix",
+"source": "Évangile selon saint Luc 23, 34",
+"couleur": "#7a2e3a",
+"fond": "bg/17.jpg"
+},
+{
+"id": 18,
+"titre": "Comme nous pardonnons",
+"texte": "Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés.",
+"auteur": "Le Notre Père",
+"source": "Évangile selon saint Matthieu 6, 12",
+"couleur": "#8a6034",
+"fond": "bg/18.jpg"
+},
+{
+"id": 19,
+"titre": "Tendresse",
+"texte": "Soyez entre vous pleins de générosité et de tendresse. Pardonnez-vous les uns aux autres, comme Dieu vous a pardonné dans le Christ.",
+"auteur": "Saint Paul",
+"source": "Lettre aux Éphésiens 4, 32",
+"couleur": "#8a5a78",
+"fond": "bg/19.jpg"
+},
+{
+"id": 20,
+"titre": "Dieu ne se fatigue jamais",
+"texte": "Dieu ne se fatigue jamais de pardonner, c'est nous qui nous fatiguons de demander sa miséricorde.",
+"auteur": "Pape François",
+"source": "Evangelii gaudium, n° 3",
+"couleur": "#4a6688",
+"fond": "bg/20.jpg"
+},
+{
+"id": 21,
+"titre": "Une belle idée…",
+"texte": "Tout le monde dit que le pardon est une belle idée, jusqu'au jour où il a quelque chose à pardonner.",
+"auteur": "C. S. Lewis",
+"source": "Les Fondements du christianisme",
+"couleur": "#3e4756",
+"fond": "bg/21.jpg"
+},
+{
+"id": 22,
+"titre": "Un mot difficile",
+"texte": "Pardon. Un mot difficile, certes, mais pourtant si nécessaire.",
+"auteur": "Pape François",
+"source": "Audience générale, 13 mai 2015",
+"couleur": "#6e4630",
+"fond": "bg/22.jpg"
+},
+{
+"id": 23,
+"titre": "En famille",
+"texte": "On ne peut vivre sans se pardonner, ou tout au moins on ne peut vivre bien, en particulier en famille.",
+"auteur": "Pape François",
+"source": "Audience générale, 4 novembre 2015",
+"couleur": "#3e4672",
+"fond": "bg/23.jpg"
+},
+{
+"id": 24,
+"titre": "Humain, divin",
+"texte": "L'erreur est humaine, le pardon divin.",
+"auteur": "Alexander Pope",
+"source": "",
+"couleur": "#9a6a3a",
+"fond": "bg/24.jpg"
+},
+{
+"id": 25,
+"titre": "Pouvoir aimer",
+"texte": "Celui qui est dépourvu du pouvoir de pardonner est dépourvu du pouvoir d'aimer.",
+"auteur": "Martin Luther King",
+"source": "",
+"couleur": "#7a2a3a",
+"fond": "bg/25.jpg"
+},
+{
+"id": 26,
+"titre": "Mon frère",
+"texte": "Jean Valjean, mon frère, vous n'appartenez plus au mal, mais au bien.",
+"auteur": "Victor Hugo",
+"source": "Les Misérables — Mgr Myriel",
+"couleur": "#6a4a24",
+"fond": "bg/26.jpg"
+},
+{
+"id": 27,
+"titre": "Sincèrement pardonné",
+"texte": "Je prie pour le frère qui m'a frappé, auquel j'ai sincèrement pardonné.",
+"auteur": "Saint Jean-Paul II",
+"source": "Quatre jours après l'attentat, 17 mai 1981",
+"couleur": "#4a6a90",
+"fond": "bg/27.jpg"
+},
+{
+"id": 28,
+"titre": "Avant la nuit",
+"texte": "Que le soleil ne se couche pas sur votre colère.",
+"auteur": "Saint Paul",
+"source": "Lettre aux Éphésiens 4, 26",
+"couleur": "#6a2e56",
+"fond": "bg/28.jpg"
+},
+{
+"id": 29,
+"titre": "Sans rancune",
+"texte": "L'amour prend patience… il ne s'emporte pas ; il n'entretient pas de rancune.",
+"auteur": "Saint Paul",
+"source": "Première lettre aux Corinthiens 13, 4-5",
+"couleur": "#2f6e78",
+"fond": "bg/29.jpg"
+},
+{
+"id": 30,
+"titre": "Vaincre le mal",
+"texte": "Ne te laisse pas vaincre par le mal, mais sois vainqueur du mal par le bien.",
+"auteur": "Saint Paul",
+"source": "Lettre aux Romains 12, 21",
+"couleur": "#3e5a36",
+"fond": "bg/30.jpg"
+},
+{
+"id": 31,
+"titre": "Va d'abord",
+"texte": "Va d'abord te réconcilier avec ton frère, et ensuite viens présenter ton offrande.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Matthieu 5, 24",
+"couleur": "#7a4e46",
+"fond": "bg/31.jpg"
+},
+{
+"id": 32,
+"titre": "Une chose nouvelle",
+"texte": "Ne vous souvenez plus des événements anciens… Voici que je fais une chose nouvelle : elle germe déjà, ne la voyez-vous pas ?",
+"auteur": "Livre d'Isaïe 43, 18-19",
+"source": "",
+"couleur": "#3e7a34",
+"fond": "bg/32.jpg"
+},
+{
+"id": 33,
+"titre": "Aussi loin",
+"texte": "Aussi loin qu'est l'orient de l'occident, il met loin de nous nos péchés.",
+"auteur": "Psaume 102 (103), 12",
+"source": "",
+"couleur": "#4a3e72",
+"fond": "bg/33.jpg"
+},
+{
+"id": 34,
+"titre": "Pardonnez",
+"texte": "Ne jugez pas, et vous ne serez pas jugés… Pardonnez, et vous serez pardonnés.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Luc 6, 37",
+"couleur": "#4a7a3a",
+"fond": "bg/34.jpg"
+},
+{
+"id": 35,
+"titre": "Ne leur compte pas",
+"texte": "Seigneur, ne leur compte pas ce péché.",
+"auteur": "Saint Étienne, en mourant",
+"source": "Actes des Apôtres 7, 60",
+"couleur": "#3a4068",
+"fond": "bg/35.jpg"
+},
+{
+"id": 36,
+"titre": "Je ne te condamne pas",
+"texte": "Moi non plus, je ne te condamne pas.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Jean 8, 11",
+"couleur": "#2e6e80",
+"fond": "bg/36.jpg"
+},
+{
+"id": 37,
+"titre": "Ils pleurèrent",
+"texte": "Ésaü courut à sa rencontre, le serra dans ses bras, se jeta à son cou et l'embrassa ; ils pleurèrent.",
+"auteur": "Livre de la Genèse 33, 4",
+"source": "Les deux frères réconciliés",
+"couleur": "#6a3e52",
+"fond": "bg/37.jpg"
+},
+{
+"id": 38,
+"titre": "Votre frère",
+"texte": "Je suis Joseph, votre frère… Maintenant, ne vous affligez pas.",
+"auteur": "Livre de la Genèse 45, 4-5",
+"source": "Joseph retrouve ceux qui l'avaient vendu",
+"couleur": "#8a5a30",
+"fond": "bg/38.jpg"
+},
+{
+"id": 39,
+"titre": "Encore loin",
+"texte": "Il était encore loin quand son père l'aperçut et fut saisi de compassion ; il courut se jeter à son cou.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Luc 15, 20",
+"couleur": "#7a5644",
+"fond": "bg/39.jpg"
+},
+{
+"id": 40,
+"titre": "Le cœur des fils",
+"texte": "Il ramènera le cœur des pères vers leurs fils, et le cœur des fils vers leurs pères.",
+"auteur": "Livre de Malachie 3, 24",
+"source": "",
+"couleur": "#7a4a66",
+"fond": "bg/40.jpg"
+},
+{
+"id": 41,
+"titre": "Comme la forêt",
+"texte": "La famille est comme la forêt : de loin, elle paraît dense ; de près, on voit que chaque arbre a sa place.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#3a5a30",
+"fond": "bg/41.jpg"
+},
+{
+"id": 42,
+"titre": "Ensemble quand même",
+"texte": "La langue et les dents se disputent parfois, pourtant elles vivent ensemble.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#7a3a3a",
+"fond": "bg/42.jpg"
+},
+{
+"id": 43,
+"titre": "D'où tu viens",
+"texte": "Quand tu ne sais plus où tu vas, retourne-toi et regarde d'où tu viens.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#8a4a2a",
+"fond": "bg/43.jpg"
+},
+{
+"id": 44,
+"titre": "Plus loin",
+"texte": "Seul, on va plus vite ; ensemble, on va plus loin.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#8a6a34",
+"fond": "bg/44.jpg"
+},
+{
+"id": 45,
+"titre": "Deux tombes",
+"texte": "Avant de partir en quête de vengeance, creuse deux tombes.",
+"auteur": "Proverbe chinois",
+"source": "",
+"couleur": "#4a5058",
+"fond": "bg/45.jpg"
+},
+{
+"id": 46,
+"titre": "Le poison",
+"texte": "La rancune, c'est boire du poison en espérant que l'autre en meure.",
+"auteur": "Sagesse populaire",
+"source": "",
+"couleur": "#3a4a3a",
+"fond": "bg/46.jpg"
+},
+{
+"id": 47,
+"titre": "Soixante secondes",
+"texte": "Pour chaque minute de colère, on perd soixante secondes de bonheur.",
+"auteur": "Attribué à R. W. Emerson",
+"source": "",
+"couleur": "#8a4a6a",
+"fond": "bg/47.jpg"
+},
+{
+"id": 48,
+"titre": "Une colère qui a vieilli",
+"texte": "La haine, c'est une colère qui a vieilli.",
+"auteur": "D'après saint Augustin",
+"source": "",
+"couleur": "#4a4c56",
+"fond": "bg/48.jpg"
+},
+{
+"id": 49,
+"titre": "Là où est l'offense",
+"texte": "Là où est l'offense, que je mette le pardon.",
+"auteur": "Prière pour la paix",
+"source": "Attribuée à saint François d'Assise",
+"couleur": "#3a6a9a",
+"fond": "bg/49.jpg"
+},
+{
+"id": 50,
+"titre": "Apprendre à aimer",
+"texte": "Si les gens peuvent apprendre à haïr, ils peuvent aussi apprendre à aimer.",
+"auteur": "Nelson Mandela",
+"source": "Un long chemin vers la liberté",
+"couleur": "#2e5a7a",
+"fond": "bg/50.jpg"
+},
+{
+"id": 51,
+"titre": "Se souvenir autrement",
+"texte": "Pardonner, ce n'est pas oublier. C'est se souvenir, et renoncer à rendre le coup.",
+"auteur": "D'après Desmond Tutu",
+"source": "",
+"couleur": "#8a4422",
+"fond": "bg/51.jpg"
+},
+{
+"id": 52,
+"titre": "L'impardonnable",
+"texte": "Le pardon pardonne seulement l'impardonnable.",
+"auteur": "Jacques Derrida",
+"source": "",
+"couleur": "#6a3020",
+"fond": "bg/52.jpg"
+},
+{
+"id": 53,
+"titre": "Douce pluie",
+"texte": "La clémence ne se commande pas : elle tombe du ciel comme une douce pluie.",
+"auteur": "William Shakespeare",
+"source": "Le Marchand de Venise",
+"couleur": "#4a6a54",
+"fond": "bg/53.jpg"
+},
+{
+"id": 54,
+"titre": "Un comportement",
+"texte": "La paix n'est pas un vain mot, mais un comportement.",
+"auteur": "Félix Houphouët-Boigny",
+"source": "",
+"couleur": "#2a5a7a",
+"fond": "bg/54.jpg"
+},
+{
+"id": 55,
+"titre": "Pardon et justice",
+"texte": "Le pardon s'oppose à la rancune et à la vengeance, et non à la justice.",
+"auteur": "Saint Jean-Paul II",
+"source": "Message pour la Journée mondiale de la paix, 2002",
+"couleur": "#3e4a7a",
+"fond": "bg/55.jpg"
+},
+{
+"id": 56,
+"titre": "L'essentiel",
+"texte": "On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.",
+"auteur": "Antoine de Saint-Exupéry",
+"source": "Le Petit Prince",
+"couleur": "#3a3a6a",
+"fond": "bg/56.jpg"
+},
+{
+"id": 57,
+"titre": "Le temps",
+"texte": "Le temps est un grand maître, il règle bien des choses.",
+"auteur": "Pierre Corneille",
+"source": "Sertorius",
+"couleur": "#6a8a4a",
+"fond": "bg/57.jpg"
+},
+{
+"id": 58,
+"titre": "Pour que l'amour dure",
+"texte": "Sans se donner et sans se pardonner, l'amour ne reste pas, il ne dure pas.",
+"auteur": "Pape François",
+"source": "Audience générale, 4 novembre 2015",
+"couleur": "#8a4a2a",
+"fond": "bg/58.jpg"
+},
+{
+"id": 59,
+"titre": "Couvrir les fautes",
+"texte": "La haine provoque des querelles, mais l'amour couvre toutes les fautes.",
+"auteur": "Livre des Proverbes 10, 12",
+"source": "",
+"couleur": "#6a5a7a",
+"fond": "bg/59.jpg"
+},
+{
+"id": 60,
+"titre": "En frères",
+"texte": "Qu'il est bon, qu'il est doux d'habiter en frères tous ensemble !",
+"auteur": "Psaume 132 (133), 1",
+"source": "",
+"couleur": "#4a3e6a",
+"fond": "bg/60.jpg"
+},
+{
+"id": 61,
+"titre": "Tant qu'on aime",
+"texte": "On pardonne tant que l'on aime.",
+"auteur": "La Rochefoucauld",
+"source": "Maximes",
+"couleur": "#7a4a5a",
+"fond": "bg/61.jpg"
+},
+{
+"id": 62,
+"titre": "Seul l'amour",
+"texte": "Les ténèbres ne peuvent pas chasser les ténèbres ; seule la lumière le peut. La haine ne peut pas chasser la haine ; seul l'amour le peut.",
+"auteur": "Martin Luther King",
+"source": "",
+"couleur": "#2a3466",
+"fond": "bg/62.jpg"
+},
+{
+"id": 63,
+"titre": "Ne pas lui ressembler",
+"texte": "La meilleure manière de se venger, c'est de ne pas ressembler à celui qui nous a offensés.",
+"auteur": "Marc Aurèle",
+"source": "Pensées",
+"couleur": "#4e5866",
+"fond": "bg/63.jpg"
+},
+{
+"id": 64,
+"titre": "Un premier pas",
+"texte": "Un voyage de mille lieues commence toujours par un premier pas.",
+"auteur": "Lao-Tseu",
+"source": "",
+"couleur": "#8a5a40",
+"fond": "bg/64.jpg"
+},
+{
+"id": 65,
+"titre": "Patience",
+"texte": "Patience et longueur de temps font plus que force ni que rage.",
+"auteur": "Jean de La Fontaine",
+"source": "Le Lion et le Rat",
+"couleur": "#3e7a6a",
+"fond": "bg/65.jpg"
+},
+{
+"id": 66,
+"titre": "Maintenant",
+"texte": "Le meilleur moment pour planter un arbre, c'était il y a vingt ans. Le deuxième meilleur moment, c'est maintenant.",
+"auteur": "Proverbe chinois",
+"source": "",
+"couleur": "#4a7a3a",
+"fond": "bg/66.jpg"
+},
+{
+"id": 67,
+"titre": "Jamais trop tard",
+"texte": "Il n'est jamais trop tard pour bien faire.",
+"auteur": "Proverbe",
+"source": "",
+"couleur": "#9a6a3a",
+"fond": "bg/67.jpg"
+},
+{
+"id": 68,
+"titre": "Des racines",
+"texte": "Quand les racines sont profondes, il n'y a pas de raison de craindre le vent.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#7a4a2a",
+"fond": "bg/68.jpg"
+},
+{
+"id": 69,
+"titre": "Tout un village",
+"texte": "Il faut tout un village pour élever un enfant.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#6a2e4a",
+"fond": "bg/69.jpg"
+},
+{
+"id": 70,
+"titre": "Aime",
+"texte": "Aime, et fais ce que tu veux.",
+"auteur": "Saint Augustin",
+"source": "",
+"couleur": "#9a6a3a",
+"fond": "bg/70.jpg"
+},
+{
+"id": 71,
+"titre": "Au soir de la vie",
+"texte": "Au soir de cette vie, nous serons jugés sur l'amour.",
+"auteur": "Saint Jean de la Croix",
+"source": "",
+"couleur": "#8a5a40",
+"fond": "bg/71.jpg"
+},
+{
+"id": 72,
+"titre": "Les raisons du cœur",
+"texte": "Le cœur a ses raisons que la raison ne connaît point.",
+"auteur": "Blaise Pascal",
+"source": "Pensées",
+"couleur": "#4e4680",
+"fond": "bg/72.jpg"
+},
+{
+"id": 73,
+"titre": "Tout donner",
+"texte": "Aimer, c'est tout donner, et se donner soi-même.",
+"auteur": "Sainte Thérèse de Lisieux",
+"source": "",
+"couleur": "#8a5a72",
+"fond": "bg/73.jpg"
+},
+{
+"id": 74,
+"titre": "La même direction",
+"texte": "Aimer, ce n'est point nous regarder l'un l'autre, mais regarder ensemble dans la même direction.",
+"auteur": "Antoine de Saint-Exupéry",
+"source": "Terre des hommes",
+"couleur": "#4a7a3a",
+"fond": "bg/74.jpg"
+},
+{
+"id": 75,
+"titre": "Ne plus aimer",
+"texte": "L'enfer, c'est de ne plus aimer.",
+"auteur": "Georges Bernanos",
+"source": "Journal d'un curé de campagne",
+"couleur": "#1e2a4a",
+"fond": "bg/75.jpg"
+},
+{
+"id": 76,
+"titre": "Plus profond encore",
+"texte": "Il n'y a pas de gouffre si profond que l'amour de Dieu ne soit plus profond encore.",
+"auteur": "D'après Betsie ten Boom",
+"source": "Morte à Ravensbrück",
+"couleur": "#4a5866",
+"fond": "bg/76.jpg"
+},
+{
+"id": 77,
+"titre": "Une cuillerée de miel",
+"texte": "On prend plus de mouches avec une cuillerée de miel qu'avec un baril de vinaigre.",
+"auteur": "Attribué à saint François de Sales",
+"source": "",
+"couleur": "#8a5a2a",
+"fond": "bg/77.jpg"
+},
+{
+"id": 78,
+"titre": "N'ayez pas peur",
+"texte": "N'ayez pas peur ! Ouvrez, ouvrez toutes grandes les portes au Christ !",
+"auteur": "Saint Jean-Paul II",
+"source": "Homélie du 22 octobre 1978",
+"couleur": "#6a2e4a",
+"fond": "bg/78.jpg"
+},
+{
+"id": 79,
+"titre": "Son nom",
+"texte": "Le nom de Dieu est miséricorde.",
+"auteur": "Pape François",
+"source": "Titre de son livre, 2016",
+"couleur": "#7a5a2a",
+"fond": "bg/79.jpg"
+},
+{
+"id": 80,
+"titre": "La charité",
+"texte": "Seule la charité sauvera le monde.",
+"auteur": "Saint Luigi Orione",
+"source": "",
+"couleur": "#7a4a3a",
+"fond": "bg/80.jpg"
+},
+{
+"id": 81,
+"titre": "Votre Père vous pardonnera",
+"texte": "Si vous pardonnez aux hommes leurs fautes, votre Père céleste vous pardonnera aussi.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Matthieu 6, 14",
+"couleur": "#4a6a8a",
+"fond": "bg/81.jpg"
+},
+{
+"id": 82,
+"titre": "Un cœur pur",
+"texte": "Crée en moi un cœur pur, ô mon Dieu, renouvelle et raffermis au fond de moi mon esprit.",
+"auteur": "Psaume 50 (51), 12",
+"source": "",
+"couleur": "#3e7a7a",
+"fond": "bg/82.jpg"
+},
+{
+"id": 83,
+"titre": "Un cœur nouveau",
+"texte": "Je vous donnerai un cœur nouveau… J'ôterai de votre chair le cœur de pierre, je vous donnerai un cœur de chair.",
+"auteur": "Livre d'Ézékiel 36, 26",
+"source": "",
+"couleur": "#5a5a6a",
+"fond": "bg/83.jpg"
+},
+{
+"id": 84,
+"titre": "Son frère qu'il voit",
+"texte": "Celui qui n'aime pas son frère, qu'il voit, ne saurait aimer Dieu, qu'il ne voit pas.",
+"auteur": "Saint Jean",
+"source": "Première lettre de saint Jean 4, 20",
+"couleur": "#8a5a6a",
+"fond": "bg/84.jpg"
+},
+{
+"id": 85,
+"titre": "En paix",
+"texte": "Autant que possible, pour ce qui dépend de vous, vivez en paix avec tous les hommes.",
+"auteur": "Saint Paul",
+"source": "Lettre aux Romains 12, 18",
+"couleur": "#7a4e46",
+"fond": "bg/85.jpg"
+},
+{
+"id": 86,
+"titre": "Une réponse douce",
+"texte": "Une réponse douce calme la fureur, une parole blessante fait monter la colère.",
+"auteur": "Livre des Proverbes 15, 1",
+"source": "",
+"couleur": "#6a2e4a",
+"fond": "bg/86.jpg"
+},
+{
+"id": 87,
+"titre": "Artisans de paix",
+"texte": "Heureux les artisans de paix, car ils seront appelés fils de Dieu.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Matthieu 5, 9",
+"couleur": "#4a7a3a",
+"fond": "bg/87.jpg"
+},
+{
+"id": 88,
+"titre": "Bénissez",
+"texte": "Ne rendez pas le mal pour le mal, ni l'insulte pour l'insulte ; au contraire, bénissez.",
+"auteur": "Saint Pierre",
+"source": "Première lettre de saint Pierre 3, 9",
+"couleur": "#5a4c86",
+"fond": "bg/88.jpg"
+},
+{
+"id": 89,
+"titre": "Lent à la colère",
+"texte": "Que chacun soit prompt à écouter, lent à parler, lent à la colère.",
+"auteur": "Saint Jacques",
+"source": "Lettre de saint Jacques 1, 19",
+"couleur": "#3e7a6a",
+"fond": "bg/89.jpg"
+},
+{
+"id": 90,
+"titre": "Blancs comme la neige",
+"texte": "Si vos péchés sont comme l'écarlate, ils deviendront blancs comme la neige.",
+"auteur": "Livre d'Isaïe 1, 18",
+"source": "",
+"couleur": "#5a6474",
+"fond": "bg/90.jpg"
+},
+{
+"id": 91,
+"titre": "Chaque matin",
+"texte": "Les bontés du Seigneur ne sont pas épuisées, ses miséricordes ne sont pas à leur fin ; elles se renouvellent chaque matin.",
+"auteur": "Livre des Lamentations 3, 22-23",
+"source": "",
+"couleur": "#9a6a3a",
+"fond": "bg/91.jpg"
+},
+{
+"id": 92,
+"titre": "Au matin, la joie",
+"texte": "Le soir, les pleurs ; au matin, les cris de joie.",
+"auteur": "Psaume 29 (30), 6",
+"source": "",
+"couleur": "#8a5a6a",
+"fond": "bg/92.jpg"
+},
+{
+"id": 93,
+"titre": "Un temps pour tout",
+"texte": "Il y a un temps pour pleurer, et un temps pour rire ; un temps pour démolir, et un temps pour bâtir.",
+"auteur": "Livre de Qohèleth 3, 3-4",
+"source": "",
+"couleur": "#7a4a2a",
+"fond": "bg/93.jpg"
+},
+{
+"id": 94,
+"titre": "Une créature nouvelle",
+"texte": "Si quelqu'un est dans le Christ, il est une créature nouvelle. Le monde ancien s'en est allé.",
+"auteur": "Saint Paul",
+"source": "Deuxième lettre aux Corinthiens 5, 17",
+"couleur": "#3e7a6a",
+"fond": "bg/94.jpg"
+},
+{
+"id": 95,
+"titre": "Au fond de la mer",
+"texte": "Il jettera au fond de la mer tous nos péchés.",
+"auteur": "Livre de Michée 7, 19",
+"source": "",
+"couleur": "#26305e",
+"fond": "bg/95.jpg"
+},
+{
+"id": 96,
+"titre": "Revenu à la vie",
+"texte": "Il fallait festoyer et se réjouir ; car ton frère que voilà était mort, et il est revenu à la vie.",
+"auteur": "Jésus",
+"source": "Évangile selon saint Luc 15, 32",
+"couleur": "#8a5a6a",
+"fond": "bg/96.jpg"
+},
+{
+"id": 97,
+"titre": "Sans repos",
+"texte": "Tu nous as faits pour toi, Seigneur, et notre cœur est sans repos tant qu'il ne repose pas en toi.",
+"auteur": "Saint Augustin",
+"source": "Confessions",
+"couleur": "#5a4c86",
+"fond": "bg/97.jpg"
+},
+{
+"id": 98,
+"titre": "Le jour se lève",
+"texte": "Aussi longue que soit la nuit, le jour finit toujours par se lever.",
+"auteur": "Proverbe africain",
+"source": "",
+"couleur": "#7a3a3a",
+"fond": "bg/98.jpg"
+},
+{
+"id": 99,
+"titre": "Toutes choses nouvelles",
+"texte": "Voici que je fais toutes choses nouvelles.",
+"auteur": "Livre de l'Apocalypse 21, 5",
+"source": "",
+"couleur": "#9a6a3a",
+"fond": "bg/99.jpg"
+},
+{
+"id": 100,
+"titre": "La paix",
+"texte": "Que le Seigneur te bénisse et te garde ! Qu'il fasse briller sur toi son visage ! Qu'il t'apporte la paix !",
+"auteur": "Bénédiction d'Aaron",
+"source": "Livre des Nombres 6, 24-26",
+"couleur": "#7a5a3a",
+"fond": "bg/100.jpg"
+}
+]

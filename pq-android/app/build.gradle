@@ -1,0 +1,37 @@
+plugins { id 'com.android.application' }
+
+def numero = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
+
+android {
+    namespace 'ci.frereamourdemarie.pensees'
+    compileSdk 34
+    defaultConfig {
+        applicationId "ci.frereamourdemarie.pensees"
+        minSdk 24
+        targetSdk 34
+        versionCode numero
+        versionName "1.0." + numero
+    }
+    signingConfigs {
+        pq {
+            storeFile file('pq.keystore')
+            storePassword 'android'
+            keyAlias 'pensees'
+            keyPassword 'android'
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.pq }
+        release { minifyEnabled false; signingConfig signingConfigs.pq }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources { noCompress 'jpg', 'ttf', 'json' }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.webkit:webkit:1.11.0'
+}

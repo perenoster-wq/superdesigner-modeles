@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0d0b1e">
+<title>Pensées Quotidiennes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ÉCRAN D'ACCUEIL -->
+<div id="splash">
+  <canvas id="lueurs"></canvas>
+  <div class="splash-contenu">
+    <div class="logo-rond"><span>«&nbsp;»</span></div>
+    <h1 class="splash-titre">Pensées<br>Quotidiennes</h1>
+    <div class="jauge"><div class="jauge-remplie" id="jauge"></div></div>
+    <div class="jauge-pct" id="jaugePct">0 %</div>
+  </div>
+  <div class="splash-credit">Powered by <b>Frère Amour de Marie, fdp</b></div>
+</div>
+
+<div id="app">
+  <header class="entete">
+    <div>
+      <div class="entete-titre">Pensées Quotidiennes</div>
+      <div class="entete-date" id="dateJour"></div>
+    </div>
+    <button class="btn-icone" id="btnMenu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="12" cy="19" r="1.2"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <!-- AUJOURD'HUI -->
+    <section class="ecran actif" id="ecran-jour">
+      <button class="statut" id="statutJour"></button>
+      <div class="apercu-zone">
+        <button class="fleche" id="btnPrec" aria-label="Pensée précédente">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="apercu-cadre" id="cadreApercu"><img id="apercu" alt="Aperçu de la pensée"></div>
+        <button class="fleche" id="btnSuiv" aria-label="Pensée suivante">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="info-pensee" id="infoPensee"></div>
+
+      <div class="bloc-titre">Modèle</div>
+      <div class="modeles" id="listeModeles"></div>
+
+      <div class="options">
+        <label class="interrupteur">
+          <input type="checkbox" id="chkTexte">
+          <span class="glissiere"></span>
+          <span>Joindre le texte de la citation</span>
+        </label>
+        <div class="formats" id="formats">
+          <button data-format="carre" class="format">Carré</button>
+          <button data-format="story" class="format">Story</button>
+        </div>
+      </div>
+
+      <button class="btn-partager" id="btnPartager">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+        Partager
+      </button>
+      <div class="progression" id="progression"></div>
+    </section>
+
+    <!-- BIBLIOTHÈQUE -->
+    <section class="ecran" id="ecran-biblio">
+      <input type="search" class="recherche" id="recherche" placeholder="Rechercher un mot, un auteur…">
+      <div class="filtres" id="filtres">
+        <button data-filtre="toutes" class="filtre actif">Toutes</button>
+        <button data-filtre="nonpartagees" class="filtre">À partager</button>
+        <button data-filtre="partagees" class="filtre">Partagées</button>
+        <button data-filtre="miennes" class="filtre">Mes citations</button>
+      </div>
+      <div class="grille" id="grille"></div>
+    </section>
+
+    <!-- AJOUTER -->
+    <section class="ecran" id="ecran-ajout">
+      <h2 class="titre-ecran" id="titreAjout">Nouvelle citation</h2>
+      <label class="champ"><span>Citation *</span>
+        <textarea id="fTexte" rows="4" placeholder="Écris ou colle la citation ici"></textarea></label>
+      <label class="champ"><span>Auteur</span>
+        <input id="fAuteur" placeholder="Ex. : Saint Augustin, Proverbe africain…"></label>
+      <label class="champ"><span>Source (facultatif)</span>
+        <input id="fSource" placeholder="Ex. : Évangile selon saint Luc 6, 37"></label>
+      <label class="champ"><span>Titre de l'affiche (facultatif)</span>
+        <input id="fTitre" placeholder="Laisse vide : je le choisis pour toi"></label>
+
+      <div class="bloc-titre">Image de fond</div>
+      <div class="fonds" id="listeFonds"></div>
+      <button class="btn-secondaire" id="btnPhoto">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-9 7"/></svg>
+        Utiliser une de mes photos
+      </button>
+      <input type="file" id="fPhoto" accept="image/*" hidden>
+
+      <div class="bloc-titre">Couleur du bandeau</div>
+      <div class="couleurs" id="listeCouleurs"></div>
+
+      <div class="bloc-titre">Aperçu</div>
+      <div class="apercu-ajout"><img id="apercuAjout" alt="Aperçu de la nouvelle citation"></div>
+
+      <div class="actions-ajout">
+        <button class="btn-secondaire" id="btnAnnulerAjout" hidden>Annuler</button>
+        <button class="btn-partager" id="btnEnregistrer">Enregistrer</button>
+      </div>
+      <button class="btn-danger" id="btnSupprimer" hidden>Supprimer cette citation</button>
+    </section>
+  </main>
+
+  <nav class="onglets">
+    <button class="onglet actif" data-ecran="jour">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <span>Aujourd'hui</span></button>
+    <button class="onglet" data-ecran="biblio">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      <span>Bibliothèque</span></button>
+    <button class="onglet" data-ecran="ajout">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+      <span>Ajouter</span></button>
+  </nav>
+</div>
+
+<!-- MENU -->
+<div class="voile" id="voileMenu" hidden>
+  <div class="feuille" id="feuilleMenu">
+    <div class="feuille-titre">Pensées Quotidiennes</div>
+    <button class="feuille-btn" id="btnReinit">Remettre à zéro l'historique des partages</button>
+    <button class="feuille-btn" id="btnApropos">À propos</button>
+    <button class="feuille-btn discret" id="btnFermerMenu">Fermer</button>
+  </div>
+  <div class="feuille" id="feuilleApropos" hidden>
+    <div class="feuille-titre">Pensées Quotidiennes</div>
+    <p>Une pensée par jour, à partager en un geste.<br><span id="nbPensees"></span></p>
+    <p style="color:#f3c46b">Powered by Frère Amour de Marie, fdp</p>
+    <button class="feuille-btn discret" id="btnFermer2">Fermer</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<canvas id="rendu" hidden></canvas>
+<script src="app.js"></script>
+</body>
+</html>

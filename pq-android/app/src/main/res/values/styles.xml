@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Pensees" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/fond</item>
+        <item name="android:navigationBarColor">@color/barre</item>
+        <item name="android:colorAccent">@color/or</item>
+    </style>
+    <color name="fond">#0D0B1E</color>
+    <color name="barre">#141127</color>
+    <color name="or">#F3C46B</color>
+</resources>
